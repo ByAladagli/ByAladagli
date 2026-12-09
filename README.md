@@ -1,20 +1,26 @@
 # Mehmet Hilmi Özkan
 
-**Full-Stack & iGaming / SaaS Software Architect** — Building high-load web platforms, B2B marketplaces, sportsbook & casino architectures, and e-commerce automation systems.
+**Full-Stack & iGaming / SaaS Software Architect** — Building high-load web platforms, B2B marketplaces, sportsbook & casino architectures, e-commerce sync engines, and security/SEO tools.
 
 - 🌐 **Website & Portfolio:** [mehmethilmiozkan.com](https://mehmethilmiozkan.com/tr)
 - 📋 **Request a Project Quote:** [mehmethilmiozkan.com/tr/proje-teklifi](https://mehmethilmiozkan.com/tr/proje-teklifi)
-- 🛡️ **Free Site Security, Speed & SEO Tools:** [mehmethilmiozkan.com/tr/araclar](https://mehmethilmiozkan.com/tr/araclar)
+- 🛡️ **Free Security, Speed & SEO Tools:** [mehmethilmiozkan.com/tr/araclar](https://mehmethilmiozkan.com/tr/araclar)
 
 ---
 
-### Featured Open-Source Projects
+### Open-Source Repositories
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
 | **[igaming-casino-core](https://github.com/ByAladagli/igaming-casino-core)** | TypeScript, Node.js, HMAC-SHA256 | B2B Casino & Sportsbook Seamless Wallet, Double-Entry Ledger & Risk Engine |
 | **[poyrazai-marketplace](https://github.com/ByAladagli/poyrazai-marketplace)** | NestJS, Next.js, PostgreSQL, Redis | Multi-model Freelance & Service Marketplace Monorepo ([poyrazai.com](https://poyrazai.com)) |
-| **[ecommerce-marketplace-sync](https://github.com/ByAladagli/ecommerce-marketplace-sync)** | TypeScript, Node.js | Trendyol & Hepsiburada Barcode Product Import & Two-Way Stock Sync Core |
+| **[ecommerce-marketplace-sync](https://github.com/ByAladagli/ecommerce-marketplace-sync)** | TypeScript, Node.js | Trendyol, Hepsiburada & N11 Two-Way Stock Sync + EAN-13 Barcode Importer |
+| **[turkish-payment-gateways](https://github.com/ByAladagli/turkish-payment-gateways)** | TypeScript, HMAC-SHA256 | PayTR iFrame/Callback + iyzico IYZWSv2 Signing & Idempotent Payment Ledger |
+| **[nextjs-saas-turnstile-starter](https://github.com/ByAladagli/nextjs-saas-turnstile-starter)** | Next.js 15, TypeScript | Cloudflare Turnstile Verification, RBAC, Sliding-Window Rate Limiter, CSRF & CSP |
+| **[whatsapp-telegram-ai-order-bot](https://github.com/ByAladagli/whatsapp-telegram-ai-order-bot)** | TypeScript, Node.js | WhatsApp Cloud API & Telegram Order/OTP/Support Webhook Engine |
+| **[site-security-ssl-audit-cli](https://github.com/ByAladagli/site-security-ssl-audit-cli)** | TypeScript, Node.js TLS | 0–100 Website Security Headers, CSP, HSTS & SSL Expiry Audit CLI |
+| **[seo-geo-llms-txt-kit](https://github.com/ByAladagli/seo-geo-llms-txt-kit)** | TypeScript, JSON-LD | `llms.txt` Generator, Service/FAQ Schema Builders & IndexNow Ping Client |
+| **[rust-server-wipe-manager](https://github.com/ByAladagli/rust-server-wipe-manager)** | TypeScript, Node.js | Rust Dedicated Server Startup CLI, Oxide/uMod Presets, Wipe Scheduler & Discord Embeds |
 
 ---
 
