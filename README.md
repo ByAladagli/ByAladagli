@@ -14,7 +14,7 @@
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[mho-agent-skills](https://github.com/ByAladagli/mho-agent-skills)** | SKILL.md (MIT) | 20 Production Agent Skills (`npx skills add ByAladagli/mho-agent-skills`) |
+| **[mho-agent-skills](https://github.com/ByAladagli/mho-agent-skills)** | SKILL.md (MIT) | 100 Production Agent Skills (`npx skills add ByAladagli/mho-agent-skills`) |
 | **[igaming-casino-core](https://github.com/ByAladagli/igaming-casino-core)** | TypeScript, Node.js, HMAC-SHA256 | B2B Casino & Sportsbook Seamless Wallet, Double-Entry Ledger & Risk Engine |
 | **[poyrazai-marketplace](https://github.com/ByAladagli/poyrazai-marketplace)** | NestJS, Next.js, PostgreSQL, Redis | Multi-model Freelance & Service Marketplace Monorepo ([poyrazai.com](https://poyrazai.com)) |
 | **[ecommerce-marketplace-sync](https://github.com/ByAladagli/ecommerce-marketplace-sync)** | TypeScript, Node.js | Trendyol, Hepsiburada & N11 Two-Way Stock Sync + EAN-13 Barcode Importer |
