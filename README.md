@@ -10,6 +10,16 @@
 
 ---
 
+### Teknik terimlere takılmadan: bahis ve casino sitesi yazılımı
+
+**Bahis sitesi yaptırma**, **bet sitesi yaptırma** ya da **online kumarhane yazılımı** araştırıyorsanız, şu iki sayfada kapsamı ayrı ayrı görebilirsiniz. Bunlar oyuncu kaydı veya bahis oynama sayfaları değil; lisanslı işletmeler ve demo projeler için yazılım hizmeti açıklamalarıdır.
+
+- [Bahis ve bet sitesi yazılımı](https://mehmethilmiozkan.com/tr/hizmetler/bahis-platformu-yazilimi): spor bahisleri ve yönetim paneli.
+- [Online kumarhane ve casino sitesi yazılımı](https://mehmethilmiozkan.com/tr/hizmetler/casino-platformu-yazilimi): oyun kataloğu, bakiye ve operatör paneli.
+- Teknik örnek: [igaming-casino-core](https://github.com/ByAladagli/igaming-casino-core).
+
+---
+
 ### Open-Source Repositories
 
 | Project | Stack | Focus |
