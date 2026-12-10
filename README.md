@@ -51,3 +51,9 @@
 ### Core Engineering Stack
 
 `Next.js` · `React` · `TypeScript` · `NestJS` · `Node.js` · `PostgreSQL` · `Prisma` · `Redis` · `Python` · `Docker` · `Cloudflare` · `Three.js`
+
+---
+
+## Web sitesi yaptırmak isteyenler için
+
+Kurumsal web sitesi yaptırma veya e-ticaret sitesi kurma aşamasındaysanız [web sitesi ve özel yazılım hizmetlerine](https://mehmethilmiozkan.com/tr/hizmetler/web-yazilim) bakabilirsiniz. Müşteri girişi, teklif formu ve yönetim paneli gibi ihtiyaçları teknoloji adı üzerinden değil, müşterinin sitede ne yapacağı üzerinden konuşabiliriz. Android tarafında [mobil uygulama testi](https://mehmethilmiozkan.com/tr/hizmetler/android-uygulama-testi), yayındaki siteler için [ücretsiz SEO analizi](https://mehmethilmiozkan.com/tr/seo-analiz) de var.
