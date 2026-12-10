@@ -27,6 +27,17 @@
 
 ---
 
+### Commercial Solutions (Licensed Showcases)
+
+| Product | Stack | Focus |
+| :--- | :--- | :--- |
+| **[ticket-queue-seat-lock-engine](https://github.com/ByAladagli/ticket-queue-seat-lock-engine)** | TypeScript, Redis, PostgreSQL | Stadium & Event Virtual Waiting Room, Atomic Seat-Locking & Idempotent Checkout |
+| **[turkish-efatura-ubl-tr-kit](https://github.com/ByAladagli/turkish-efatura-ubl-tr-kit)** | TypeScript, UBL-TR 1.2 XML | Turkish e-Fatura / e-Arşiv XML Builder, VKN/TCKN Checksums & Minor-Unit KDV |
+| **[cargo-tracking-tr-sdk](https://github.com/ByAladagli/cargo-tracking-tr-sdk)** | TypeScript, ZPL, Webhooks | Unified Yurtiçi, Aras, MNG & KolayGelsin Router + UTF-8 ZPL Labels |
+| **[rag-pgvector-hybrid-mcp](https://github.com/ByAladagli/rag-pgvector-hybrid-mcp)** | TypeScript, pgvector, MCP | Multi-Tenant Hybrid RAG (Cosine + BM25 RRF) & Prompt-Injection Guard |
+
+---
+
 ### Core Engineering Stack
 
 `Next.js` · `React` · `TypeScript` · `NestJS` · `Node.js` · `PostgreSQL` · `Prisma` · `Redis` · `Python` · `Docker` · `Cloudflare` · `Three.js`
